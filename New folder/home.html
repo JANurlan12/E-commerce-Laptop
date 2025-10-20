@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=======Google Fonts=========-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- =========Icon Cdn================-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+    <!-- =========HEADER STYLES========= -->
+    <link rel="stylesheet" href="header.css">
+
+    <!-- =========HOME STYLES========= -->
+    <link rel="stylesheet" href="home.css">
+
+    <script src="home.js" defer></script>
+    <title>Ecommerce Website</title>
+</head>
+
+<body class="home">
+
+    <!---===========================Header Section=================================-->
+
+    <header class="primary-header container flex">
+        <div class="header-inner-one flex">
+            <div class="logo">
+                <img src="elogo/Logo.png" alt="Logo">
+            </div>
+            <button class="mobile-close-btn" data-visible="false" aria-controls="primary-navigation">
+                <i class="uil uil-times-circle"></i>
+            </button>
+            <nav>
+                <ul id="primary-navigation" data-visible="false" class="primary-navigation flex">
+                    <li>
+                        <a class="nav-btn active fs-100 fs-montserrat bold-500" href="/New folder/home.html">Дэлгүүр</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="/New folder/shop.html">Хямдралтай
+                            бараа</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="/New folder/about.html">Бидний Тухай</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="/New folder/contact.html">Холбоо
+                            барих</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-actions flex">
+            <a href="/New folder/Login/index.html" class="login-btn fs-100 fs-montserrat bold-500"
+                id="form_show">Нэвтрэх</a>
+
+            <button class="icon-btn search-btn">
+                <i class="uil uil-search"></i>
+            </button>
+
+            <button id="cart-box" aria-controls="cart-icon" class="icon-btn cart-btn">
+                <i class="uil uil-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </button>
+
+            <!-- Cart Box -->
+            <div id="cart-icon" data-visible="false" class="cart-icon">
+                <div class="shopping flex">
+                    <p>Дэлгүүрийн сагс</p>
+                    <button id="cross-btn" class="icon-btn close-btn">
+                        <i class="uil uil-times"></i>
+                    </button>
+                </div>
+                <div class="cart bold-800 flex">
+                    <i class="uil uil-shopping-cart-alt"></i>
+                    <p>Тэрэг хоосон байна</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-open-btn">
+            <i class="uil uil-align-right"></i>
+        </div>
+    </header>
+
+    <!---===========================End Header Section=================================-->
+
+    <!---===========================Hero Section================================-->
+    <main class="hero-section slide-in-up">
+        <div class="video-bg"></div>
+        <div class="hero-text">
+            <h1></h1>
+            <p></p>
+        </div>
+        <div class="video-bg">
+            <video autoplay muted loop playsinline>
+                <source src="/MAC/MacbookAir15.mp4" type="video/mp4" />
+            </video>
+        </div>
+
+    </main>
+
+
+
+
+
+    <!---===========================End Header Section=================================-->
+
+
+    <!---===========================Product Section=================================-->
+
+
+    <section class="product-section">
+
+        <!---===========================1=================================-->
+        <div class="category bg-black slide-in-up">
+            <div class="product-image-container">
+                <img src="/MAC/MacbookAir15.png" alt="Macbook Air 15">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">Macbook Air 15 inch</h3>
+                <p class="text-white fs-50 fs-montserrat">Apple</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================2=================================-->
+        <div class="category bg-beige slide-in-up">
+            <div class="product-image-container">
+                <img src="/MAC/macbook 16 pro.png" alt="Macbook Pro 16">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">Macbook Pro 16 inch</h3>
+                <p class="text-white fs-50 fs-montserrat">Apple</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================3=================================-->
+        <div class="category bg-light-brown slide-in-up">
+            <div class="product-image-container">
+                <img src="/MAC/macbook air 13 m3.png" alt="Macbook Air 13">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">Macbook Air 13 inch</h3>
+                <p class="text-white fs-50 fs-montserrat">Apple</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================4=================================-->
+        <div class="category bg-light-blue slide-in-up">
+            <div class="product-image-container">
+                <img src="/MAC/macbook 14 pro 14.png" alt="Macbook 14 Pro">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">Macbook 14 Pro</h3>
+                <p class="text-white fs-50 fs-montserrat">Apple</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================5=================================-->
+        <div class="category bg-black slide-in-up">
+            <div class="product-image-container">
+                <img src="/DELL/XPS 15 Laptop.png" alt="Dell XPS 15">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">XPS 15</h3>
+                <p class="text-white fs-50 fs-montserrat">DELL</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================6=================================-->
+        <div class="category bg-black slide-in-up">
+            <div class="product-image-container">
+                <img src="/DELL/Dell XPS 13 Plus Laptop.png" alt="Dell XPS 13 Plus">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">XPS 13 Plus</h3>
+                <p class="text-white fs-50 fs-montserrat">DELL</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================7=================================-->
+        <div class="category bg-blue slide-in-up">
+            <div class="product-image-container">
+                <img src="/DELL/xps14.png" alt="Dell XPS 14">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">XPS 14</h3>
+                <p class="text-white fs-50 fs-montserrat">DELL</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================8=================================-->
+        <div class="category bg-light-brown slide-in-up">
+            <div class="product-image-container">
+                <img src="/DELL/XPS 15 Laptop.png" alt="Dell XPS 13">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">XPS 13</h3>
+                <p class="text-white fs-50 fs-montserrat">DELL</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================9=================================-->
+        <div class="category bg-black slide-in-up">
+            <div class="product-image-container">
+                <img src="/ASUS/ASUS ROG Zephyrus G16.png" alt="ASUS ROG Zephyrus G16">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">ROG Zephyrus G16</h3>
+                <p class="text-white fs-50 fs-montserrat">ASUS</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================10=================================-->
+        <div class="category bg-ocean-blue slide-in-up">
+            <div class="product-image-container">
+                <img src="/ASUS/ASUS VivoBook S15.png" alt="ASUS VivoBook">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">VivoBook</h3>
+                <p class="text-white fs-50 fs-montserrat">ASUS</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================11=================================-->
+        <div class="category bg-light-brown slide-in-up">
+            <div class="product-image-container">
+                <img src="/ASUS/ASUS-ROG-STRIX-SCAR-II-GL504.png" alt="ASUS ROG STRIX SCAR II">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">ROG STRIX SCAR II</h3>
+                <p class="text-white fs-50 fs-montserrat">ASUS</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+        <!---===========================12=================================-->
+        <div class="category bg-blue slide-in-up">
+            <div class="product-image-container">
+                <img src="/ASUS/ASUSZENBOOK.png" alt="ASUS ZenBook">
+            </div>
+            <div class="product-content">
+                <h3 class="text-white fs-100 fs-montserrat">ZenBook</h3>
+                <p class="text-white fs-50 fs-montserrat">ASUS</p>
+                <button class="product-btn neon"><span>Худалдан авах</span></button>
+            </div>
+        </div>
+
+    </section>
+    <!---===========================Product Section=================================-->
+
+    <!---===========================Service Section=================================-->
+    <section class="service-section">
+        <div class="service slide-in-up">
+            <div class="service-icon">
+                <div class="icon-wrapper">
+                    <img src="/image/free.svg" alt="">
+                    <div class="icon-glow"></div>
+                </div>
+            </div>
+            <div class="service-info">
+                <h3 class="fs-poppins fs-200">Хүргэлт Үнэгүй</h3>
+                <p class="fs-montserrat fs-50">Бүх захиалгыг үнэгүй хүргэж байна</p>
+            </div>
+            <div class="service-hover-effect"></div>
+        </div>
+
+        <div class="service slide-in-up">
+            <div class="service-icon">
+                <div class="icon-wrapper">
+                    <img src="/image/sett.svg" alt="">
+                    <div class="icon-glow"></div>
+                </div>
+            </div>
+            <div class="service-info">
+                <h3 class="fs-poppins fs-200">Баталгаа</h3>
+                <p class="fs-montserrat fs-50">Буцаасан барааны мөнгө нь 30 өдрийн дотор буцаагддаг.</p>
+            </div>
+            <div class="service-hover-effect"></div>
+        </div>
+
+        <div class="service slide-in-up">
+            <div class="service-icon">
+                <div class="icon-wrapper">
+                    <img src="/image/supt.svg" alt="">
+                    <div class="icon-glow"></div>
+                </div>
+            </div>
+            <div class="service-info">
+                <h3 class="fs-poppins fs-200">Техникийн дэмжлэг 24/7</h3>
+                <p class="fs-montserrat fs-50">Манай онлайн дэмжлэг 24/7 ажиллаж байна</p>
+            </div>
+            <div class="service-hover-effect"></div>
+        </div>
+
+        <div class="service slide-in-up">
+            <div class="service-icon">
+                <div class="icon-wrapper">
+                    <img src="/image/pay.svg" alt="">
+                    <div class="icon-glow"></div>
+                </div>
+            </div>
+            <div class="service-info">
+                <h3 class="fs-poppins fs-200">Аюулгүй худалдан авалт</h3>
+                <p class="fs-montserrat fs-50">Бүх банкны картууд ажиллаж байна</p>
+            </div>
+            <div class="service-hover-effect"></div>
+        </div>
+    </section>
+    <!---===========================Service Section=================================-->
+
+    <!---===========================Feature Section=================================-->
+
+    <!---===========================Feature Section=================================-->
+    <section class="feature-section">
+        <div class="feature-container">
+            <div class="feature-content fade-in-up">
+                <div class="text-reveal">
+                    <h1 class="main-title">
+                        <span class="title-word">Хямдралтай</span>
+                        <span class="title-word">Laptop</span>
+                    </h1>
+                </div>
+                <div class="subtitle-reveal">
+                    <p class="subtitle">2024 оны 7-р сарын 15-н хүртэл</p>
+                </div>
+                <div class="description-reveal">
+                    <p class="description">Шилдэг үнээр, шилдэг чанартай</p>
+                </div>
+                <div class="button-reveal">
+                    <button class="feature-btn pulse"><span>Худалдан Авах</span></button>
+                </div>
+            </div>
+            <div class="feature-image fade-in-up">
+                <div class="laptop-container">
+                    <img src="/MAC/macbook 14 pro 14.png" alt="MacBook Pro" class="laptop-img">
+                    <div class="laptop-glow"></div>
+                    <div class="floating-elements">
+                        <div class="floating-element element-1">💻</div>
+                        <div class="floating-element element-2">⚡</div>
+                        <div class="floating-element element-3">🎯</div>
+                        <div class="floating-element element-4">🔥</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Доош гүйлгэх</p>
+        </div>
+    </section>
+    <!---===========================Feature Section=================================-->
+    <!---===========================Feature Section=================================-->
+
+    <!---===========================Best Seller Product=================================-->
+
+    <!---===========================Best Seller Product=================================-->
+    <section class="best-product container">
+        <h2 class="letter-spacing bold-bolder fs-300 fs-poppins bold-900 uppercase">Шилдэг борлуулалттай бүтээгдэхүүн
+        </h2>
+        <p class="fs-montserrat fs-100">Хамгийн их борлуулалттай шилдэг laptop-ууд</p>
+    </section>
+
+    <section class="best-Seller">
+        <!-- Macbook Pro 16 -->
+        <div class="product-card scale-in">
+            <div class="hot-badge">🔥 ХИТ</div>
+            <div class="product-header">
+                <div class="product-info">
+                    <h3 class="product-name">Macbook Pro 16 inch</h3>
+                    <p class="product-brand">Apple</p>
+                    <div class="product-price">8,999,999₮</div>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(56)</span>
+                    </div>
+                </div>
+                <div class="product-image">
+                    <img src="/MAC/macbook 16 pro.png" alt="Macbook Pro 16">
+                </div>
+            </div>
+            <div class="product-features">
+                <ul class="feature-list">
+                    <li>M3 Pro chip</li>
+                    <li>16GB Unified Memory</li>
+                    <li>1TB SSD Storage</li>
+                    <li>16-inch Liquid Retina XDR display</li>
+                </ul>
+            </div>
+            <div class="product-actions">
+                <button class="action-btn buy-btn">
+                    <i class="uil uil-shopping-cart-alt"></i>
+                    Худалдан авах
+                </button>
+                <button class="action-btn cart-btn">
+                    <i class="uil uil-heart-alt"></i>
+                    Хадгалах
+                </button>
+            </div>
+        </div>
+
+        <!-- Macbook 14 Pro -->
+        <div class="product-card scale-in">
+            <div class="hot-badge">🔥 ХИТ</div>
+            <div class="product-header">
+                <div class="product-info">
+                    <h3 class="product-name">Macbook 14 Pro</h3>
+                    <p class="product-brand">Apple</p>
+                    <div class="product-price">8,900,999₮</div>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(156)</span>
+                    </div>
+                </div>
+                <div class="product-image">
+                    <img src="/MAC/macbook 14 pro 14.png" alt="Macbook 14 Pro">
+                </div>
+            </div>
+            <div class="product-features">
+                <ul class="feature-list">
+                    <li>M3 Pro chip</li>
+                    <li>18GB Unified Memory</li>
+                    <li>1TB SSD Storage</li>
+                    <li>14-inch Liquid Retina XDR display</li>
+                </ul>
+            </div>
+            <div class="product-actions">
+                <button class="action-btn buy-btn">
+                    <i class="uil uil-shopping-cart-alt"></i>
+                    Худалдан авах
+                </button>
+                <button class="action-btn cart-btn">
+                    <i class="uil uil-heart-alt"></i>
+                    Хадгалах
+                </button>
+            </div>
+        </div>
+
+        <!-- Macbook Air 13 -->
+        <div class="product-card scale-in">
+            <div class="hot-badge">🔥 ХИТ</div>
+            <div class="product-header">
+                <div class="product-info">
+                    <h3 class="product-name">Macbook Air 13 inch</h3>
+                    <p class="product-brand">Apple</p>
+                    <div class="product-price">5,999,000₮</div>
+                    <div class="product-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">(87)</span>
+                    </div>
+                </div>
+                <div class="product-image">
+                    <img src="/MAC/macbook air 13 m3.png" alt="Macbook Air 13">
+                </div>
+            </div>
+            <div class="product-features">
+                <ul class="feature-list">
+                    <li>M3 chip</li>
+                    <li>8GB Unified Memory</li>
+                    <li>512GB SSD Storage</li>
+                    <li>13-inch Liquid Retina display</li>
+                </ul>
+            </div>
+            <div class="product-actions">
+                <button class="action-btn buy-btn">
+                    <i class="uil uil-shopping-cart-alt"></i>
+                    Худалдан авах
+                </button>
+                <button class="action-btn cart-btn">
+                    <i class="uil uil-heart-alt"></i>
+                    Хадгалах
+                </button>
+            </div>
+        </div>
+    </section>
+    <!---===========================Best Seller Product=================================-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!---===========================Heading Recent News=================================-->
+    <!-- ==================== NEWS SECTION HTML ==================== -->
+    <section class="recent-news-section">
+        <div class="section-header fade-in-up">
+            <h2 class="section-title">Сүүлийн Үеийн Мэдээ</h2>
+            <p class="section-subtitle">Технологийн шинэчлэл, бүтээгдэхүүний шинэчлэлийн талаарх хамгийн сүүлийн үеийн
+                мэдээллүүд</p>
+        </div>
+
+        <div class="news-carousel">
+            <div class="news-track">
+                <!-- Apple News 1 -->
+                <div class="news-card scale-in">
+                    <div class="news-image">
+                        <img src="/MAC/file.png" alt="Apple MacBook шинэчлэл">
+                        <div class="news-overlay"></div>
+                        <div class="news-badge">Шинэ</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">
+                                <i class="uil uil-calendar-alt"></i>
+                                2024-06-10
+                            </span>
+                            <span class="news-company">
+                                <i class="uil uil-building"></i>
+                                Apple
+                            </span>
+                        </div>
+                        <h3 class="news-title">Apple M3 Pro chip нь AI боловсруулалтыг шинэ түвшинд хүргэж байна</h3>
+                        <p class="news-excerpt">
+                            Шинэ M3 Pro chip нь machine learning даалгавруудад 40% илүү хурдан ажиллах бөгөөд 18 цаг
+                            хүртэлх батерейны ажиллах хугацаатай.
+                        </p>
+                        <div class="news-actions">
+                            <a href="https://www.apple.com/newsroom/2024/06/apple-unveils-new-macbook-pro-with-m3-pro-and-m3-max-chips/"
+                                class="read-more" target="_blank">
+                                Дэлгэрэнгүй унших
+                                <i class="uil uil-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Apple News 2 -->
+                <div class="news-card scale-in">
+                    <div class="news-image">
+                        <img src="/MAC/macbook air 13 m3.png" alt="MacBook Air M3">
+                        <div class="news-overlay"></div>
+                        <div class="news-badge">Анхаарал татсан</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">
+                                <i class="uil uil-calendar-alt"></i>
+                                2024-06-08
+                            </span>
+                            <span class="news-company">
+                                <i class="uil uil-building"></i>
+                                Apple
+                            </span>
+                        </div>
+                        <h3 class="news-title">MacBook Air M3: Хамгийн нимгэн, хамгийн хүчирхэг Air өгөөж</h3>
+                        <p class="news-excerpt">
+                            13 болон 15 инчийн шинэ MacBook Air M3 нь цахилгаан хэмнэлттэй гайхалтай гүйцэтгэлийг санал
+                            болгож байна.
+                        </p>
+                        <div class="news-actions">
+                            <a href="https://www.apple.com/newsroom/2024/03/apple-unveils-the-new-13-and-15-inch-macbook-air-with-the-powerful-m3-chip/"
+                                class="read-more" target="_blank">
+                                Дэлгэрэнгүй унших
+                                <i class="uil uil-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ASUS News 1 -->
+                <div class="news-card scale-in">
+                    <div class="news-image">
+                        <img src="/ASUS/ASUS ROG Zephyrus G16.png" alt="ASUS ROG Zephyrus">
+                        <div class="news-overlay"></div>
+                        <div class="news-badge">Тоглоомын</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">
+                                <i class="uil uil-calendar-alt"></i>
+                                2024-06-09
+                            </span>
+                            <span class="news-company">
+                                <i class="uil uil-building"></i>
+                                ASUS
+                            </span>
+                        </div>
+                        <h3 class="news-title">ASUS ROG Zephyrus G16: Тоглоомын laptop-уудын шинэ стандарт</h3>
+                        <p class="news-excerpt">
+                            NVIDIA GeForce RTX 4090 бүхий Zephyrus G16 нь гайхалтай гүйцэтгэл, гоёмсог дизайнаараа
+                            онцлог.
+                        </p>
+                        <div class="news-actions">
+                            <a href="https://rog.asus.com/articles/laptops/meet-the-new-rog-zephyrus-g16-2024/"
+                                class="read-more" target="_blank">
+                                Дэлгэрэнгүй унших
+                                <i class="uil uil-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ASUS News 2 -->
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="/ASUS/ASUSZENBOOK.png" alt="ASUS ZenBook">
+                        <div class="news-overlay"></div>
+                        <div class="news-badge">AI Technology</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">
+                                <i class="uil uil-calendar-alt"></i>
+                                2024-06-07
+                            </span>
+                            <span class="news-company">
+                                <i class="uil uil-building"></i>
+                                ASUS
+                            </span>
+                        </div>
+                        <h3 class="news-title">ASUS ZenBook 14 OLED: AI-д зориулсан бизнесийн laptop</h3>
+                        <p class="news-excerpt">
+                            Шинэ ZenBook 14 OLED нь AI acceleration бүхий Intel Core Ultra 7 процессороор тоноглогдсон.
+                        </p>
+                        <div class="news-actions">
+                            <a href="https://www.asus.com/news/zenbook-14-oled-2024/" class="read-more" target="_blank">
+                                Дэлгэрэнгүй унших
+                                <i class="uil uil-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DELL News 1 -->
+                <div class="news-card scale-in">
+                    <div class="news-image">
+                        <img src="/DELL/XPS 15 Laptop.png" alt="Dell XPS 15">
+                        <div class="news-overlay"></div>
+                        <div class="news-badge">Мэргэжлийн</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">
+                                <i class="uil uil-calendar-alt"></i>
+                                2024-06-06
+                            </span>
+                            <span class="news-company">
+                                <i class="uil uil-building"></i>
+                                DELL
+                            </span>
+                        </div>
+                        <h3 class="news-title">Dell XPS 15 9530: Бүтээлч мэргэжлийн хэрэглэгчдэд зориулсан</h3>
+                        <p class="news-excerpt">
+                            Intel Core i9-13900H болон NVIDIA GeForce RTX 4070 бүхий XPS 15 нь видео засвар, график
+                            дизайнд зориулагдсан.
+                        </p>
+                        <div class="news-actions">
+                            <a href="https://www.dell.com/en-us/blog/meet-the-new-xps-15/" class="read-more"
+                                target="_blank">
+                                Дэлгэрэнгүй унших
+                                <i class="uil uil-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DELL News 2 -->
+                <div class="news-card scale-in">
+                    <div class="news-image">
+                        <img src="/DELL/xps14.png" alt="Dell XPS 14">
+                        <div class="news-overlay"></div>
+                        <div class="news-badge">Зуучлагдсан</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">
+                                <i class="uil uil-calendar-alt"></i>
+                                2024-06-05
+                            </span>
+                            <span class="news-company">
+                                <i class="uil uil-building"></i>
+                                DELL
+                            </span>
+                        </div>
+                        <h3 class="news-title">Dell XPS 14: Гаргалттай гүйцэтгэл, зөөврийн дизайн</h3>
+                        <p class="news-excerpt">
+                            Шинэ XPS 14 нь 14.5 инчийн дэлгэцтэй, Intel Core Ultra 7 процессор болон AI
+                            acceleration-той.
+                        </p>
+                        <div class="news-actions">
+                            <a href="https://www.dell.com/en-us/blog/xps-14-9440-announcement/" class="read-more"
+                                target="_blank">
+                                Дэлгэрэнгүй унших
+                                <i class="uil uil-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Navigation -->
+            <div class="carousel-nav">
+                <button class="carousel-btn prev">
+                    <i class="uil uil-angle-left"></i>
+                </button>
+
+                <div class="carousel-dots"></div>
+
+                <button class="carousel-btn next">
+                    <i class="uil uil-angle-right"></i>
+                </button>
+            </div>
+
+            <!-- Auto-play Control -->
+            <div class="auto-play-indicator">
+                <span>Автомат эргэлт:</span>
+                <div class="auto-play-toggle active"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Modal -->
+    <div id="newsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalNewsContent">
+                <!-- Мэдээний дэлгэрэнгүй энд динамикаар орох -->
+            </div>
+        </div>
+    </div>
+    <!---===========================Heading Recent News=================================-->
+
+
+
+
+
+    <!---===========================Brands Section=================================-->
+    <!-- Home.html дотор brands хэсгийг дараах байдлаар солих -->
+    <section class="brands-section">
+        <div class="container">
+            <h3>Хамтын ажиллагаатай компаниуд</h3>
+            <div class="brands-grid">
+                <div class="brand-logo">
+                    <img src="elogo/APPLE.png" alt="APPLE">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/huawei.png" alt="HUAWEI">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/samsung.png" alt="SAMSUNG">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/" alt="DELL">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/" alt="HP">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!---===========================Brands Section=================================-->
+
+
+
+    <!--============================Footer Section=================================-->
+    <section class="footer">
+        <div class="footer-container">
+            <!-- Logo & Social -->
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="elogo/Logo.png" alt="Shakur's Store">
+                </div>
+                <div class="social-media">
+                    <i class="uil uil-facebook-f"></i>
+                    <i class="uil uil-instagram"></i>
+                    <i class="uil uil-twitter"></i>
+                    <i class="uil uil-linkedin"></i>
+                </div>
+            </div>
+
+            <!-- Бүтээгдэхүүн -->
+            <div class="footer-section">
+                <h3>Бүтээгдэхүүн</h3>
+                <ul class="footer-links">
+                    <li><a href="#">MacBook</a></li>
+                    <li><a href="#">Dell</a></li>
+                    <li><a href="#">ASUS</a></li>
+                    <li><a href="#">Хямдралтай</a></li>
+                </ul>
+            </div>
+
+            <!-- Дэмжлэг -->
+            <div class="footer-section">
+                <h3>Дэмжлэг</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Тусламж</a></li>
+                    <li><a href="#">Хүргэлт</a></li>
+                    <li><a href="#">Баталгаа</a></li>
+                    <li><a href="#">Буцаалт</a></li>
+                </ul>
+            </div>
+
+            <!-- Холбоо барих -->
+            <div class="footer-section">
+                <h3>Холбоо барих</h3>
+                <ul class="footer-links">
+                    <li>+976 604 777 17</li>
+                    <li>Ulaanbaatar, Mongolia</li>
+                    <li>Suhbaatar Street</li>
+                    <li>Shakur's Store LLC</li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="newsletter">
+                <h3>Мэдээллийн товчоонд бүртгүүлэх</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Имэйл хаягаа оруулна уу" class="newsletter-input">
+                    <button type="submit" class="newsletter-button">Бүртгүүлэх</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">© 2024 Бүх эрх хуулиар хамгаалагдсан Shakur's Store LLC</p>
+        </div>
+    </section>
+
+</body>
+
+</html>

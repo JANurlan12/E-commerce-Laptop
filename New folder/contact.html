@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=======Google Fonts=========-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- =========Icon Cdn================-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+    <!-- =========HEADER STYLES========= -->
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="contact.css">
+
+    <script src="contact.js" defer></script>
+    <title>Холбоо барих - Ecommerce Website</title>
+</head>
+
+<body class="contact">
+
+    <!---===========================Header Section=================================-->
+
+    <header class="primary-header container flex">
+        <div class="header-inner-one flex">
+            <div class="logo">
+                <img src="elogo/Logo.png" alt="Logo">
+            </div>
+            <button class="mobile-close-btn" data-visible="false" aria-controls="primary-navigation">
+                <i class="uil uil-times-circle"></i>
+            </button>
+            <nav>
+                <ul id="primary-navigation" data-visible="false" class="primary-navigation flex">
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="/New folder/home.html">Дэлгүүр</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="/New folder/shop.html">Хямдралтай
+                            бараа</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="/New folder/about.html">Бидний Тухай</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn active fs-100 fs-montserrat bold-500" href="/New folder/contact.html">Холбоо
+                            барих</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-actions flex">
+            <a href="/New folder/Login/index.html" class="login-btn fs-100 fs-montserrat bold-500"
+                id="form_show">Нэвтрэх</a>
+
+            <button class="icon-btn search-btn">
+                <i class="uil uil-search"></i>
+            </button>
+
+            <button id="cart-box" aria-controls="cart-icon" class="icon-btn cart-btn">
+                <i class="uil uil-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </button>
+
+            <!-- Cart Box -->
+            <div id="cart-icon" data-visible="false" class="cart-icon">
+                <div class="shopping flex">
+                    <p>Дэлгүүрийн сагс</p>
+                    <button id="cross-btn" class="icon-btn close-btn">
+                        <i class="uil uil-times"></i>
+                    </button>
+                </div>
+                <div class="cart bold-800 flex">
+                    <i class="uil uil-shopping-cart-alt"></i>
+                    <p>Тэрэг хоосон байна</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-open-btn">
+            <i class="uil uil-align-right"></i>
+        </div>
+    </header>
+
+    <!---===========================End Header Section=================================-->
+
+    <!--============================Contact Hero Section==================================-->
+
+    <section class="contact-hero-section">
+        <div class="contact-hero-bg"></div>
+        <div class="contact-hero-content slide-in-up">
+            <h1 class="contact-hero-title">Бидэнтэй <span class="gradient-text">Холбогдох</span></h1>
+            <p class="contact-hero-subtitle">Таны санал хүсэлт, асуултанд бид туслахад бэлэн байна</p>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Доош гүйлгэх</p>
+            </div>
+        </div>
+    </section>
+
+    <!--============================Contact Feature Section==================================-->
+
+    <section class="contact-feature bg-black grid">
+        <div class="contact-feature-content fade-in-up">
+            <p class="fs-montserrat text-white">Холбоо барих</p>
+            <h2 class="fs-poppins fs-300 bold-700 text-white">Бидэнтэй холбогд</h2>
+            <p class="fs-montserrat text-white fs-100">Танд асуух асуулт, санал хүсэлт байвал доорх мэдээллээр бидэнтэй
+                холбогдоорой</p>
+        </div>
+    </section>
+
+    <!--====================Contact Section===================-->
+    <section class="contact-section">
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <div class="contact-form-container fade-in-left">
+                <div class="form-header">
+                    <h2 class="form-title">Мессеж илгээх</h2>
+                    <p class="form-subtitle">Бид таны мессежийг 24 цагийн дотор хариулах болно</p>
+                </div>
+
+                <form class="contact-form grid">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Бүтэн нэр</label>
+                        <input type="text" id="name" class="form-input" placeholder="Нэрээ оруулна уу" required>
+                        <i class="uil uil-user form-icon"></i>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Имэйл хаяг</label>
+                        <input type="email" id="email" class="form-input" placeholder="имэйл@жишээ.com" required>
+                        <i class="uil uil-envelope form-icon"></i>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Утасны дугаар</label>
+                        <input type="tel" id="phone" class="form-input" placeholder="+976 XXXXXXXX">
+                        <i class="uil uil-phone form-icon"></i>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="subject" class="form-label">Гарчиг</label>
+                        <input type="text" id="subject" class="form-input" placeholder="Мессежийн гарчиг" required>
+                        <i class="uil uil-comment form-icon"></i>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message" class="form-label">Мессеж</label>
+                        <textarea id="message" class="form-textarea" rows="6"
+                            placeholder="Таны мессежийг энд бичнэ үү..." required></textarea>
+                        <i class="uil uil-edit form-icon textarea-icon"></i>
+                    </div>
+
+                    <button type="submit" class="submit-btn pulse">
+                        <i class="uil uil-message"></i>
+                        Мессеж илгээх
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Info & Map -->
+            <div class="contact-info-container fade-in-right">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3 class="info-title">Холбоо барих мэдээлэл</h3>
+
+                    <div class="info-item scale-in">
+                        <div class="info-icon">
+                            <i class="uil uil-map-marker"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Хаяг</h4>
+                            <p>Монгол улс, Улаанбаатар хот<br>Сүхбаатар дүүрэг, Shakur's Store LLC</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item scale-in">
+                        <div class="info-icon">
+                            <i class="uil uil-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Утас</h4>
+                            <p>+976 604 777 17<br>+976 956 377 07</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item scale-in">
+                        <div class="info-icon">
+                            <i class="uil uil-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Имэйл</h4>
+                            <p>info@shakursstore.mn<br>support@shakursstore.mn</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item scale-in">
+                        <div class="info-icon">
+                            <i class="uil uil-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Ажлын цаг</h4>
+                            <p>Даваа - Баасан: 9:00 - 18:00<br>Бямба - Ням: 10:00 - 16:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Section -->
+                <div class="map-container scale-in">
+                    <div class="map-placeholder">
+                        <i class="uil uil-map-marker"></i>
+                        <h4>Бидний байршил</h4>
+                        <p>Улаанбаатар хот, Сүхбаатар дүүрэг</p>
+                        <div class="map-frame">
+                            <!-- Google Maps оруулах боломжтой -->
+                            <div class="map-overlay">
+                                <p>Google Maps integration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====================Support Section======================-->
+    <section class="support-section">
+        <div class="support-container">
+            <h2 class="support-title fade-in-up">Бид танд туслахад бэлэн байна</h2>
+            <p class="support-subtitle fade-in-up">Дараах сувгуудаар бидэнтэй холбогдож болно</p>
+
+            <div class="support-grid">
+                <div class="support-card slide-in-up">
+                    <div class="support-icon">
+                        <i class="uil uil-comments"></i>
+                    </div>
+                    <h3>Чат дэмжлэг</h3>
+                    <p>Шуурхай тусламж авах</p>
+                    <button class="support-btn">Чат эхлүүлэх</button>
+                </div>
+
+                <div class="support-card slide-in-up">
+                    <div class="support-icon">
+                        <i class="uil uil-headphones"></i>
+                    </div>
+                    <h3>Дуудлага</h3>
+                    <p>Шууд ярилцлага</p>
+                    <button class="support-btn">Дуудлага хийх</button>
+                </div>
+
+                <div class="support-card slide-in-up">
+                    <div class="support-icon">
+                        <i class="uil uil-envelope-upload"></i>
+                    </div>
+                    <h3>Имэйл</h3>
+                    <p>Дэлгэрэнгүй асуулт</p>
+                    <button class="support-btn">Имэйл илгээх</button>
+                </div>
+
+                <div class="support-card slide-in-up">
+                    <div class="support-icon">
+                        <i class="uil uil-question-circle"></i>
+                    </div>
+                    <h3>Тусламж</h3>
+                    <p>Түгээмэл асуултууд</p>
+                    <button class="support-btn">Дэлгэрэнгүй туслах</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Modal -->
+    <div id="faqModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Түгээмэл Асуултууд</h2>
+                <button class="modal-close" id="closeFaqModal">
+                    <i class="uil uil-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="faq-search">
+                    <input type="text" id="faqSearch" placeholder="Асуултаа эндээс хайна уу..." class="search-input">
+                    <i class="uil uil-search search-icon"></i>
+                </div>
+
+                <div class="faq-categories">
+                    <button class="category-btn active" data-category="all">Бүгд</button>
+                    <button class="category-btn" data-category="delivery">Хүргэлт</button>
+                    <button class="category-btn" data-category="payment">Төлбөр</button>
+                    <button class="category-btn" data-category="warranty">Баталгаа</button>
+                    <button class="category-btn" data-category="returns">Буцаалт</button>
+                </div>
+
+                <div class="faq-list">
+                    <!-- Хүргэлтийн асуултууд -->
+                    <div class="faq-category-section" data-category="delivery">
+                        <h3 class="category-title">🚚 Хүргэлтийн тухай</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Хүргэлтийн хугацаа хэд вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Улаанбаатар хотод 1-2 хоног, орон нутгид 3-5 хоногийн дотор хүргэлт хийнэ. Хүргэлтийн
+                                    хугацаа байршил, цаг агаарын нөхцөлөөс хамаарч өөрчлөгдөж болно.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Хүргэлтийн үнэ хэд вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Улаанбаатар хотод 10,000₮, 500,000₮-с дээш худалдан авалт хийсэн тохиолдолд ҮНЭГҮЙ
+                                    хүргэлт үйлчилнэ. Орон нутгид 15,000-30,000₮ хооронд хүргэлтийн үнэ тогтоогдоно.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Хүргэлтийг хянах боломжтой юу?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Тийм, захиалга баталгаажсны дараа танд tracking number ирэх бөгөөд үүгээр дамжуулан
+                                    захиалгын байршлыг бодит цаг хугацаанд хянах боломжтой.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Төлбөрийн асуултууд -->
+                    <div class="faq-category-section" data-category="payment">
+                        <h3 class="category-title">💳 Төлбөрийн тухай</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Ямар төлбөрийн аргууд хүлээн авах вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Бид дараах төлбөрийн аргуудыг хүлээн авна:
+                                    <br>• Бэлнээр (хүргэлтийн үеэр)
+                                    <br>• Банкны картаар (Visa, MasterCard)
+                                    <br>• QPay, SocialPay
+                                    <br>• Банкны шилжүүлгээр
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Төлбөр төлөхөд аюулгүй юу?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Тийм, манай төлбөрийн систем SSL сертификатаар хамгаалагдсан бөгөөд таны мэдээлэл
+                                    бүрэн аюулгүй байх болно. Бид таны хувийн мэдээллийг гуравдагч этгээдэд хэзээ ч
+                                    өгөхгүй.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Зээлийн картаар төлбөр төлөх боломжтой юу?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Тийм, Visa, MasterCard зээлийн картуудаар төлбөр төлөх боломжтой. Хувааж төлөх боломж
+                                    нь банкны бодлогоос хамаарна.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Баталгааны асуултууд -->
+                    <div class="faq-category-section" data-category="warranty">
+                        <h3 class="category-title">🔧 Баталгааны тухай</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Баталгаат хугацаа хэд вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Бүх бүтээгдэхүүн 12-24 сарын баталгаатай байдаг. Тодорхой баталгаат хугацааг
+                                    бүтээгдэхүүний төрөл, үйлдвэрлэгчээс хамаарч өөр өөр байж болно.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Баталгаа дуусахад юу хийх вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Баталгаа дууссан тохиолдолд бид засварын үйлчилгээг үйлдвэрлэгчийн тогтоосон үнээр
+                                    санал болгодог. Мөн шинэ бүтээгдэхүүн худалдан авахад хөнгөлөлт үзүүлнэ.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Баталгааны нөхцөлд юу багтах вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Үйлдвэрийн гэмтэл, техникийн дутагдал баталгааны нөхцөлд багтана. Гэмтэл учруулсан,
+                                    буруу ашигласан, ус орсон тохиолдолд баталгаа хүчингүй болно.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Буцаалтын асуултууд -->
+                    <div class="faq-category-section" data-category="returns">
+                        <h3 class="category-title">🔄 Буцаалтын тухай</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Буцаалт, солилцоо хийх боломжтой юу?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Тийм, 14 хоногийн дотор буцаалт, солилцоо хийх боломжтой. Бүтээгдэхүүн анхны
+                                    нөхцөлдөө, сав баглаа боодолтойгоор буцаагдах ёстой.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Буцаалтын үйл явц хэд хоног үргэлжилдэг вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Буцаалтын хүсэлт хүлээн авсны дараа 3-5 ажлын өдрийн дотор шийдвэр гаргагдана. Төлбөр
+                                    буцаах нь банкны бодлогоос хамаарч 5-10 хоног үргэлжилнэ.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Яагаад буцаалт хийсэн мөнгөө төлөөгүй вэ?</h4>
+                                <i class="uil uil-plus"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Буцаалтын мөнгө ихэвчлэн 5-10 хоногийн дотор шилждэг. Хэрэв энэ хугацаа өнгөрсөн бол
+                                    манай харилцагчийн үйлчилгээний 604-777-17 дугаарт холбогдоно уу.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <p>Асуулт хариулт олдоогүй юу? <a href="#contact-form" class="contact-link">Бидэнтэй холбогдоорой</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!---===========================Brands Section=================================-->
+    <section class="brands-section">
+        <div class="container">
+            <h3>Хамтын ажиллагаатай компаниуд</h3>
+            <div class="brands-grid">
+                <div class="brand-logo">
+                    <img src="elogo/APPLE.png" alt="APPLE">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/huawei.png" alt="HUAWEI">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/samsung.png" alt="SAMSUNG">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/dell.png" alt="DELL">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/hp.png" alt="HP">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--============================Footer Section=================================-->
+    <section class="footer">
+        <div class="footer-container">
+            <!-- Logo & Social -->
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="elogo/Logo.png" alt="Shakur's Store">
+                </div>
+                <div class="social-media">
+                    <i class="uil uil-facebook-f"></i>
+                    <i class="uil uil-instagram"></i>
+                    <i class="uil uil-twitter"></i>
+                    <i class="uil uil-linkedin"></i>
+                </div>
+            </div>
+
+            <!-- Бүтээгдэхүүн -->
+            <div class="footer-section">
+                <h3>Бүтээгдэхүүн</h3>
+                <ul class="footer-links">
+                    <li><a href="#">MacBook</a></li>
+                    <li><a href="#">Dell</a></li>
+                    <li><a href="#">ASUS</a></li>
+                    <li><a href="#">Хямдралтай</a></li>
+                </ul>
+            </div>
+
+            <!-- Дэмжлэг -->
+            <div class="footer-section">
+                <h3>Дэмжлэг</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Тусламж</a></li>
+                    <li><a href="#">Хүргэлт</a></li>
+                    <li><a href="#">Баталгаа</a></li>
+                    <li><a href="#">Буцаалт</a></li>
+                </ul>
+            </div>
+
+            <!-- Холбоо барих -->
+            <div class="footer-section">
+                <h3>Холбоо барих</h3>
+                <ul class="footer-links">
+                    <li>+976 604 777 17</li>
+                    <li>Ulaanbaatar, Mongolia</li>
+                    <li>Suhbaatar Street</li>
+                    <li>Shakur's Store LLC</li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="newsletter">
+                <h3>Мэдээллийн товчоонд бүртгүүлэх</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Имэйл хаягаа оруулна уу" class="newsletter-input">
+                    <button type="submit" class="newsletter-button">Бүртгүүлэх</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">© 2024 Бүх эрх хуулиар хамгаалагдсан Shakur's Store LLC</p>
+        </div>
+    </section>
+
+</body>
+
+</html>

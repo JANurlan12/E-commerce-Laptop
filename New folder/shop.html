@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хямдралтай Бараа - Shakur's Store</title>
+
+    <!--=======Google Fonts=========-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!--=======Google Fonts=========-->
+
+    <!-- =========Icon Cdn================-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <!-- =========Icon Cdn================-->
+
+    <!-- =========HEADER STYLES========= -->
+    <!-- =========SHOP STYLES========= -->
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="shop.css">
+
+    <!-- =========HEADER SCRIPTS========= -->
+    <script src="header.js" defer></script>
+    <!-- =========SHOP SCRIPTS========= -->
+    <script src="shop.js" defer></script>
+</head>
+
+<body class="shop-page">
+
+    <!---===========================Header Section=================================-->
+    <header class="primary-header flex">
+        <div class="header-inner-one flex">
+            <div class="logo">
+                <img src="elogo/Logo.png" alt="Logo">
+            </div>
+            <button class="mobile-close-btn" data-visible="false" aria-controls="primary-navigation">
+                <i class="uil uil-times-circle"></i>
+            </button>
+            <nav>
+                <ul id="primary-navigation" data-visible="false" class="primary-navigation flex">
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="home.html">Дэлгүүр</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn active fs-100 fs-montserrat bold-500" href="shop.html">Хямдралтай бараа</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="about.html">Бидний Тухай</a>
+                    </li>
+                    <li>
+                        <a class="nav-btn fs-100 fs-montserrat bold-500" href="contact.html">Холбоо барих</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-actions flex">
+            <a href="/New folder/Login/index.html" class="login-btn fs-100 fs-montserrat bold-500"
+                id="form_show">Нэвтрэх</a>
+
+
+            <button class="icon-btn search-btn">
+                <i class="uil uil-search"></i>
+            </button>
+
+            <button id="cart-box" aria-controls="cart-icon" class="icon-btn cart-btn">
+                <i class="uil uil-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </button>
+
+            <!-- Cart Box -->
+            <div id="cart-icon" data-visible="false" class="cart-icon">
+                <div class="shopping flex">
+                    <p>Дэлгүүрийн сагс</p>
+                    <button id="cross-btn" class="icon-btn close-btn">
+                        <i class="uil uil-times"></i>
+                    </button>
+                </div>
+                <div class="cart bold-800 flex">
+                    <i class="uil uil-shopping-cart-alt"></i>
+                    <p>Тэрэг хоосон байна</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-open-btn">
+            <i class="uil uil-align-right"></i>
+        </div>
+    </header>
+    <!---===========================End Header Section=================================-->
+
+    <!--============================Shop Feature Section==================================-->
+    <section class="shop-hero-section">
+        <div class="shop-hero-content">
+            <div class="breadcrumb">
+                <a href="home.html">Дэлгүүр</a>
+                <span class="separator">/</span>
+                <span class="current">Хямдралтай Бараа</span>
+            </div>
+            <h1 class="shop-hero-title">Хямдралтай Бараа</h1>
+            <p class="shop-hero-subtitle">Шилдэг laptop-ууд онцгой хямдралтай үнээр</p>
+        </div>
+        <div class="hero-decoration">
+            <div class="decoration-circle circle-1"></div>
+            <div class="decoration-circle circle-2"></div>
+            <div class="decoration-circle circle-3"></div>
+        </div>
+    </section>
+
+    <!--============================Main Content Section==================================-->
+    <main class="shop-main-container">
+        <div class="shop-content-wrapper">
+            <!-- Sidebar Section -->
+            <aside class="shop-sidebar">
+                <div class="sidebar-search">
+                    <div class="search-container">
+                        <input type="text" placeholder="Бараа хайх..." class="search-input">
+                        <button class="search-btn">
+                            <i class="uil uil-search"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="sidebar-header">
+                        <h3>Барааны ангилал</h3>
+                        <button class="toggle-btn" id="category-toggle">
+                            <i class="uil uil-angle-down"></i>
+                        </button>
+                    </div>
+                    <div class="category-list" id="category-list">
+                        <div class="category-item">
+                            <input type="checkbox" id="macbook" class="category-checkbox">
+                            <label for="macbook" class="category-label">MacBook</label>
+                            <span class="product-count">(4)</span>
+                        </div>
+                        <div class="category-item">
+                            <input type="checkbox" id="dell" class="category-checkbox">
+                            <label for="dell" class="category-label">Dell</label>
+                            <span class="product-count">(3)</span>
+                        </div>
+                        <div class="category-item">
+                            <input type="checkbox" id="asus" class="category-checkbox">
+                            <label for="asus" class="category-label">ASUS</label>
+                            <span class="product-count">(4)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="sidebar-header">
+                        <h3>Үнэ</h3>
+                    </div>
+                    <div class="price-filter">
+                        <div class="price-range">
+                            <input type="range" min="0" max="10000000" value="5000000" class="price-slider">
+                            <div class="price-values">
+                                <span>0₮</span>
+                                <span>10,000,000₮</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Products Section -->
+            <section class="products-section">
+                <div class="products-header">
+                    <div class="products-info">
+                        <h2>Хямдралтай Laptop-ууд</h2>
+                        <p>1-10-аас 10 бүтээгдэхүүн харуулж байна</p>
+                    </div>
+                    <div class="sort-options">
+                        <select class="sort-select">
+                            <option value="default">Эрэмбэлэх</option>
+                            <option value="price-low">Үнэ: Багаас өндөр</option>
+                            <option value="price-high">Үнэ: Өндрөөс бага</option>
+                            <option value="name">Нэр</option>
+                            <option value="popular">Алдартай</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-badge discount">-15%</div>
+                        <div class="product-image">
+                            <img src="/DELL/Dell XPS 13 Plus Laptop.png" alt="Dell XPS 13 Plus">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Dell XPS 13 Plus</h3>
+                            <p class="product-brand">DELL</p>
+                            <div class="product-price">
+                                <span class="current-price">3,999,000₮</span>
+                                <span class="original-price">4,699,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★☆</div>
+                                <span class="rating-count">(24)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-badge discount">-20%</div>
+                        <div class="product-image">
+                            <img src="/DELL/XPS 15 Laptop.png" alt="Dell XPS 15">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Dell XPS 15</h3>
+                            <p class="product-brand">DELL</p>
+                            <div class="product-price">
+                                <span class="current-price">4,999,000₮</span>
+                                <span class="original-price">6,249,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★★</div>
+                                <span class="rating-count">(36)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-badge discount">-25%</div>
+                        <div class="product-image">
+                            <img src="/ASUS/ASUS ROG Zephyrus G16.png" alt="ASUS ROG Zephyrus G16">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">ROG Zephyrus G16</h3>
+                            <p class="product-brand">ASUS</p>
+                            <div class="product-price">
+                                <span class="current-price">5,800,000₮</span>
+                                <span class="original-price">7,733,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★☆</div>
+                                <span class="rating-count">(18)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-badge discount">-10%</div>
+                        <div class="product-image">
+                            <img src="/ASUS/ASUSZENBOOK.png" alt="ASUS ZenBook">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">ASUS ZenBook</h3>
+                            <p class="product-brand">ASUS</p>
+                            <div class="product-price">
+                                <span class="current-price">5,300,000₮</span>
+                                <span class="original-price">5,889,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★★</div>
+                                <span class="rating-count">(42)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-badge discount">-18%</div>
+                        <div class="product-image">
+                            <img src="/MAC/MacbookAir15.png" alt="MacBook Air 15">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">MacBook Air 15"</h3>
+                            <p class="product-brand">Apple</p>
+                            <div class="product-price">
+                                <span class="current-price">6,100,000₮</span>
+                                <span class="original-price">7,439,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★★</div>
+                                <span class="rating-count">(57)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-badge new">Шинэ</div>
+                        <div class="product-image">
+                            <img src="/MAC/macbook air 13 m3.png" alt="MacBook Air 13">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">MacBook Air 13"</h3>
+                            <p class="product-brand">Apple</p>
+                            <div class="product-price">
+                                <span class="current-price">7,200,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★☆</div>
+                                <span class="rating-count">(31)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <div class="product-badge discount">-22%</div>
+                        <div class="product-image">
+                            <img src="/MAC/macbook 16 pro.png" alt="MacBook Pro 16">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">MacBook Pro 16"</h3>
+                            <p class="product-brand">Apple</p>
+                            <div class="product-price">
+                                <span class="current-price">8,700,000₮</span>
+                                <span class="original-price">11,154,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★★</div>
+                                <span class="rating-count">(29)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <div class="product-badge discount">-15%</div>
+                        <div class="product-image">
+                            <img src="/MAC/macbook 14 pro 14.png" alt="MacBook Pro 14">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">MacBook Pro 14"</h3>
+                            <p class="product-brand">Apple</p>
+                            <div class="product-price">
+                                <span class="current-price">8,800,000₮</span>
+                                <span class="original-price">10,353,000₮</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">★★★★★</div>
+                                <span class="rating-count">(45)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <button class="add-to-cart-btn">
+                                <i class="uil uil-shopping-cart"></i>
+                                Сагсанд нэмэх
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="uil uil-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="pagination-btn active">1</button>
+                    <button class="pagination-btn">2</button>
+                    <button class="pagination-btn">3</button>
+                    <button class="pagination-btn next">
+                        Дараах <i class="uil uil-arrow-right"></i>
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!---===========================Brands Section=================================-->
+    <!-- Home.html дотор brands хэсгийг дараах байдлаар солих -->
+    <section class="brands-section">
+        <div class="container">
+            <h3>Хамтын ажиллагаатай компаниуд</h3>
+            <div class="brands-grid">
+                <div class="brand-logo">
+                    <img src="elogo/APPLE.png" alt="APPLE">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/huawei.png" alt="HUAWEI">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/samsung.png" alt="SAMSUNG">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/" alt="DELL">
+                </div>
+                <div class="brand-logo">
+                    <img src="elogo/" alt="HP">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--============================Footer Section=================================-->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="elogo/Logo.png" alt="Shakur's Store">
+                </div>
+                <p class="footer-description">
+                    Шилдэг laptop-уудыг хамгийн хямд үнээр танд хүргэж байна
+                </p>
+                <div class="social-media">
+                    <a href="#" class="social-link"><i class="uil uil-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="uil uil-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="uil uil-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="uil uil-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Бүтээгдэхүүн</h3>
+                <ul class="footer-links">
+                    <li><a href="#">MacBook</a></li>
+                    <li><a href="#">Dell</a></li>
+                    <li><a href="#">ASUS</a></li>
+                    <li><a href="shop.html">Хямдралтай</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Дэмжлэг</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Тусламж</a></li>
+                    <li><a href="#">Хүргэлт</a></li>
+                    <li><a href="#">Баталгаа</a></li>
+                    <li><a href="#">Буцаалт</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Холбоо барих</h3>
+                <ul class="footer-links">
+                    <li><i class="uil uil-phone"></i> +976 604 777 17</li>
+                    <li><i class="uil uil-map-marker"></i> Улаанбаатар, Сүхбаатар дүүрэг</li>
+                    <li><i class="uil uil-building"></i> Shakur's Store LLC</li>
+                </ul>
+            </div>
+
+            <div class="footer-section newsletter">
+                <h3>Мэдээллийн товчоо</h3>
+                <p>Шинэ бүтээгдэхүүн, хямдралын мэдээлэл авахыг хүсвэл бүртгүүлээрэй</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Имэйл хаягаа оруулна уу" required>
+                    <button type="submit">Бүртгүүлэх</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Shakur's Store LLC. Бүх эрх хуулиар хамгаалагдсан.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
